@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   viewBox="0 0 48 48"
+   id="svg2714"
+   sodipodi:docname="YWC-eDownloads.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2718" />
+  <sodipodi:namedview
+     id="namedview2716"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="4.125"
+     inkscape:cx="43.151515"
+     inkscape:cy="51.393939"
+     inkscape:window-width="1920"
+     inkscape:window-height="1004"
+     inkscape:window-x="0"
+     inkscape:window-y="28"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2714" />
+  <path
+     d="m 36.31,5 c 5.859,4.062 9.688,10.831 9.688,18.5 0,12.426 -10.07,22.5 -22.5,22.5 -7.669,0 -14.438,-3.828 -18.5,-9.688 1.037,1.822 2.306,3.499 3.781,4.969 4.085,3.712 9.514,5.969 15.469,5.969 12.703,0 23,-10.298 23,-23 0,-5.954 -2.256,-11.384 -5.969,-15.469 C 39.81,7.306 38.132,6.037 36.31,5 Z m 4.969,3.781 c 3.854,4.113 6.219,9.637 6.219,15.719 0,12.703 -10.297,23 -23,23 -6.081,0 -11.606,-2.364 -15.719,-6.219 4.16,4.144 9.883,6.719 16.219,6.719 12.703,0 23,-10.298 23,-23 0,-6.335 -2.575,-12.06 -6.719,-16.219 z"
+     style="display:inline;opacity:0.05"
+     id="path2694"
+     inkscape:label="shadow4" />
+  <path
+     d="m 41.28,8.781 c 3.712,4.085 5.969,9.514 5.969,15.469 0,12.703 -10.297,23 -23,23 -5.954,0 -11.384,-2.256 -15.469,-5.969 4.113,3.854 9.637,6.219 15.719,6.219 12.703,0 23,-10.298 23,-23 0,-6.081 -2.364,-11.606 -6.219,-15.719 z"
+     style="display:inline;opacity:0.1"
+     id="path2696"
+     inkscape:label="shadow3" />
+  <path
+     d="M 31.25,2.375 C 39.865,5.529 46,13.792 46,23.505 c 0,12.426 -10.07,22.5 -22.5,22.5 -9.708,0 -17.971,-6.135 -21.12,-14.75 a 23,23 0 0 0 44.875,-7 23,23 0 0 0 -16,-21.875 z"
+     style="display:inline;opacity:0.2"
+     id="path2698"
+     inkscape:label="shadow2" />
+  <path
+     d="M 24,1 C 11.297,1 1,11.297 1,24 l 12,1 11,-1 z"
+     style="display:none;fill:#f24f1c"
+     id="path2702"
+     inkscape:label="orig-red" />
+  <path
+     d="M 1,24 C 1,36.703 11.297,47 24,47 L 25,36 24,24 Z"
+     style="display:none;fill:#00abec"
+     id="path3267"
+     inkscape:label="ble-w-b" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="new-red">
+    <ellipse
+       style="fill:#e5333d;stroke-width:1.12685;fill-opacity:1"
+       id="path3374"
+       cx="23.861618"
+       cy="24.016144"
+       rx="23.24168"
+       ry="22.989254" />
+  </g>
+  <path
+     d="M 4.6290247,11.058777 C -7.8255174,30.033045 10.533491,48.63532 24,47 L 25,36 24,24 Z"
+     style="fill:#349ce5;fill-opacity:1;opacity:1"
+     id="path2704"
+     inkscape:label="ble-w"
+     sodipodi:nodetypes="ccccc" />
+  <path
+     d="M 24,24 V 47 C 36.703,47 47,36.703 47,24 Z"
+     style="display:none;fill:#ffba00"
+     id="path3265"
+     inkscape:label="yel-c-b" />
+  <path
+     d="m 23.985962,24.081229 0.155092,22.995217 c 17.86877,-0.38833 29.520882,-20.048975 19.333142,-35.244149 z"
+     style="fill:#b3e534;stroke-width:1.00195;fill-opacity:1"
+     id="path2706"
+     inkscape:label="yel-c"
+     sodipodi:nodetypes="cccc" />
+  <path
+     d="m 40.03,7.531 c 3.712,4.084 5.969,9.514 5.969,15.469 0,12.703 -10.297,23 -23,23 C 17.045,46 11.615,43.744 7.53,40.031 11.708,44.322 17.54,47 23.999,47 c 12.703,0 23,-10.298 23,-23 0,-6.462 -2.677,-12.291 -6.969,-16.469 z"
+     style="display:inline;opacity:0.1"
+     id="path2712"
+     inkscape:label="shadow1" />
+  <path
+     d="M 24,1 C 11.297,1 1,10.849502 1,23.000442 l 12,0.956541 11,-0.956541 z"
+     style="display:none;fill:#f24f1c;stroke-width:0.978029"
+     id="path3261"
+     inkscape:label="red-yt-b" />
+  <path
+     id="path3263"
+     style="display:none;fill:#f24f1c;stroke-width:1.15012"
+     inkscape:label="red-yt"
+     sodipodi:type="inkscape:offset"
+     inkscape:radius="1.8037356"
+     inkscape:original="M 26.472656 2.8378906 C 16.718104 2.4223985 7.0790539 5.5645646 1.0957031 11.896484 L 13.365234 19.974609 L 26.056641 25.849609 L 43.390625 7.5078125 C 38.220831 4.617693 32.325388 3.0871859 26.472656 2.8378906 z "
+     d="M 26.548828,1.0351562 C 16.357502,0.6010599 6.228096,3.8399208 -0.21484375,10.658203 a 1.803916,1.803916 0 0 0 0.31835937,2.744141 L 12.373047,21.480469 a 1.803916,1.803916 0 0 0 0.234375,0.130859 l 12.691406,5.875 a 1.803916,1.803916 0 0 0 2.06836,-0.398437 L 44.701172,8.7460938 a 1.803916,1.803916 0 0 0 -0.429688,-2.8125 C 38.828629,2.8908222 32.663708,1.2956176 26.548828,1.0351562 Z"
+     transform="matrix(1.0860918,0,0,0.8756478,-3.3816217,2.2138713)" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Y">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:22.8092px;font-family:C059;-inkscape-font-specification:'C059 Bold';display:inline;fill:#5e5c64;stroke-width:1.90077"
+       x="14.587626"
+       y="20.39958"
+       id="text3780"
+       transform="scale(1.06904,0.93541868)"><tspan
+         sodipodi:role="line"
+         id="tspan3778"
+         x="14.587626"
+         y="20.39958"
+         style="fill:#5e5c64;stroke-width:1.90077">Y</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:22.6633px;font-family:C059;-inkscape-font-specification:'C059 Bold';display:inline;fill:#b3e533;stroke-width:1.88862;fill-opacity:1"
+       x="15.137513"
+       y="20.479532"
+       id="text3776"
+       transform="scale(1.05586,0.94709522)"><tspan
+         sodipodi:role="line"
+         id="tspan3774"
+         x="15.137513"
+         y="20.479532"
+         style="stroke-width:1.88862;fill:#b3e533;fill-opacity:1">Y</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="C">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:21.385px;font-family:C059;-inkscape-font-specification:'C059 Bold';fill:#5e5c64;stroke-width:1.78208"
+       x="28.702454"
+       y="36.111206"
+       id="text3906"
+       transform="scale(0.89832193,1.1131867)"><tspan
+         sodipodi:role="line"
+         id="tspan3904"
+         x="28.702454"
+         y="36.111206"
+         style="stroke-width:1.78208">C</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:21.3047px;font-family:C059;-inkscape-font-specification:'C059 Bold';fill:#3584e4;stroke-width:1.77539"
+       x="29.137142"
+       y="36.307827"
+       id="text3965"
+       transform="scale(0.897468,1.1142459)"><tspan
+         sodipodi:role="line"
+         id="tspan3963"
+         x="29.137142"
+         y="36.307827"
+         style="fill:#3584e4;stroke-width:1.77539">C</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="W">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:12px;font-family:C059;-inkscape-font-specification:'C059 Bold';white-space:pre;inline-size:15.3762;display:inline;fill:#5e5c64"
+       x="4.2493343"
+       y="23.88089"
+       id="text3961"
+       transform="matrix(1.5044471,0,0,1.9150087,-1.7494603,-5.5730232)"><tspan
+         x="4.2493343"
+         y="23.88089"
+         id="tspan915">W</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:12px;font-family:C059;-inkscape-font-specification:'C059 Bold';white-space:pre;inline-size:15.3762;display:inline;fill:#e01b24"
+       x="4.2493343"
+       y="23.88089"
+       id="text3969"
+       transform="matrix(1.4742703,0,0,1.9228501,-1.1940576,-5.4817057)"><tspan
+         x="4.2493343"
+         y="23.88089"
+         id="tspan917">W</tspan></text>
+  </g>
+</svg>

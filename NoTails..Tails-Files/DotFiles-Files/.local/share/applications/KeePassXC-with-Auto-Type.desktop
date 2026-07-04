@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=KeePassXC με Auto-Type
+Comment=Εκτελεί το KeePassXC με Auto-Type που είναι η ισχυρότερη μέθοδος αποφυγής καταγραφής των κωδικών
+Exec="/usr/local/bin/keepassxc -platform xcb" %F "/usr/bin/keepassxc -platform xcb" %F
+Icon=/usr/share/icons/hicolor/scalable/apps/keepassxc-unlocked.svg
+Terminal=false
+Type=Application

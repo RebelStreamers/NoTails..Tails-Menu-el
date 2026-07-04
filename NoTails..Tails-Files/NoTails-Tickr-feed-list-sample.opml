@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>NoTails.. Tails Μενού Tickr Feed List</title>
+  </head>
+  <body>
+    <outline text="Debian News" xmlUrl="https://www.debian.org/News/news" tickrFeedRank="   "/>
+    <outline text="Debian Security News" xmlUrl="https://www.debian.org/security/dsa-long" tickrFeedRank="   "/>
+    <outline text="Tails News RSS" xmlUrl="https://tails.net/news/index.en.rss" tickrFeedRank="   "/>
+    <outline text="Tails News Atom" xmlUrl="https://tails.net/news/index.en.atom" tickrFeedRank="   "/>
+    <outline text="TorProject Blog" xmlUrl="https://blog.torproject.org/feed.xml" tickrFeedRank="   "/>
+    <outline text="Guardian Project - Orbot Tor for Android" xmlUrl="https://guardianproject.info/index.xml" tickrFeedRank="   "/>
+    <outline text="Slashdot" xmlUrl="http://rss.slashdot.org/Slashdot/slashdot" tickrFeedRank="   "/>
+    <outline text="Into the Void.gr" xmlUrl="https://www.void.gr/kargig/blog/feed/" tickrFeedRank="   "/>
+    <outline text="RebelStreamers" xmlUrl="https://www.rebelstreamers.com/feeds/posts/default?alt%3Drss" tickrFeedRank="   "/>
+    <outline text="Ars Technica Technology News" xmlUrl="https://feeds.arstechnica.com/arstechnica/technology-lab" tickrFeedRank="   "/>
+    <outline text="Gamelink.gr News" xmlUrl="https://gamelink.gr/feed_rss_updated.xml" tickrFeedRank="   "/>
+    <outline text="El Gamelink.gr Νέα" xmlUrl="https://el.gamelink.gr/feed_rss_updated.xml" tickrFeedRank="   "/>
+  </body>
+</opml>
+<!-- Exported on Sat 13 Dec 2025 08:32:25 PM UTC -->

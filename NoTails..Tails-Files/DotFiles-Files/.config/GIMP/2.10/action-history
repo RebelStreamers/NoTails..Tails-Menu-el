@@ -1,0 +1,15 @@
+# GIMP action-history
+
+(history-item "layers-alpha-selection-replace" 1)
+(history-item "select-none" 1)
+(history-item "dialogs-preferences" 0)
+(history-item "image-resize-to-selection" 0)
+(history-item "layers-new" 0)
+(history-item "image-resize" 0)
+(history-item "file-save-as" 0)
+(history-item "dialogs-about" 0)
+(history-item "plug-in-metadata-editor" 0)
+(history-item "plug-in-metadata-viewer" 0)
+(history-item "image-properties" 1)
+
+# end of action-history

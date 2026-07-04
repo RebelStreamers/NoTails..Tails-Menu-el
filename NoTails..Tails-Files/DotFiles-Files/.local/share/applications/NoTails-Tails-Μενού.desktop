@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=NoTails.. Tails Μενού
+Comment=Το NoTails.. Tails Μενού είναι ένα αρθρωτό Zenity script το οποίο σχεδιάστηκε για να ενισχύσει τις λειτουργίες και την ασφάλεια στο Tails OS αλλά και στα Linux Desktops με συμβατά terminals
+Exec=/home/amnesia/Persistent/NoTails-Tails-Μενού.sh
+Icon=/home/amnesia/Persistent/NoTails..Tails-Files/images/NoTails..Tails-icon.svg
+Terminal=false
+Type=Application
+Name[en_US]=NoTails.. Tails Μενού
+StartupNotify=false

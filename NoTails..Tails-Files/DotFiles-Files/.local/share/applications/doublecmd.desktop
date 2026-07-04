@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Double Commander the best TotalCMD Alt
+Comment=Εκτελεί το πρόγραμμα doublecmd-gtk το οποίο αν και gtk2 παραμένει το καλύτερο εναλλακτό πρόγραμμα του γνωστού TotalCMD για Windows
+Exec=bash -c /usr/bin/doublecmd
+Icon=/usr/share/icons/hicolor/scalable/apps/doublecmd.svg
+Terminal=true
+Type=Application

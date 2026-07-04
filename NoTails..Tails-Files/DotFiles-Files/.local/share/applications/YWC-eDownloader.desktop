@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Yt-dlp Wget Curl Downloader
+Comment=Κατεβάστε Αρχεία και Βίντεο με τα Yt-dlp Wget και Curl χρησιμοποιώντας το Standalone Downloader Zenity script του NoTails.. Tails Mενού
+Exec=bash "/home/amnesia/Persistent/NoTails..Tails-Files/5.standalone-download-video-with-yt-dlp.sh"
+Icon=/home/amnesia/Persistent/NoTails..Tails-Files/images/YWC-eDownloads.svg
+Terminal=true
+Type=Application
+Name[en_US]=Yt-dlp Wget Curl Downloader
+StartupNotify=false

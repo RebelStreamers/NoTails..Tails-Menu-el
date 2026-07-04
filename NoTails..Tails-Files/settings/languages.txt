@@ -1,0 +1,1 @@
+[('xkb', 'gr'), ('xkb', 'us'), ('ibus', 'libpinyin'), ('ibus', 'mozc-jp'), ('ibus', 'hangul'), ('ibus', 'Unikey'), ('ibus', 'chewing')]

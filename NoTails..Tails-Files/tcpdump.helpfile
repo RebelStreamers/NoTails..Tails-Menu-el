@@ -1,0 +1,56 @@
+#!/usr/bin/awk -f
+# tcpdump regular output color wrapper
+# usage: tcpdump [options] | awk -f tcpdump.awk 
+# based on this code: https://gist.github.com/elig0n/b2a810655c68ee6731df296bec0f32de
+# ελαφρώς αλλαγμένο γιατί δεν μου άρεσαν τα χρώματα αφήνοντας τα παλιά αφού δεν 
+# πειράζουν και του άλλαξα όνομα για να είναι πιο ξεκάθαρος ο ρόλος που παίζει.
+
+
+
+BEGIN {
+	LightWhite="\033[1;37m"
+	LightCyan="\033[1;36m"
+	LightGreen="\033[1;32m"
+	Yellow="\033[1;33m"
+	LightRed="\033[91m"
+	LightBlue="\033[1;34m" 
+    Reset="\033[0m"
+	teal="\033[36m"
+    magenta="\033[35m" 
+    blue="\033[34m"
+
+	ORS=""
+}
+
+{
+	for (i=1; i<=NF; i++ ) {
+		if (i==1) {
+            print LightCyan $1 Reset " "
+            # parse last dot-field (port/type) with diff. color
+		}
+		else if (i==2) {
+            print Yellow $2 Reset " "
+            # parse last dot-field (port/type) with diff. color
+		}
+		else if (i==3) {
+			print LightBlue $3 Reset " "
+			# parse last dot-field (port/type) with diff. color
+		}
+		else if (i==7) {
+			print LightRed $7 Reset " "
+			# parse last dot-field (port/type) with diff. color
+		}
+		else if (i==8) {
+			print LightRed $8 Reset " "
+			# parse last dot-field (port/type) with diff. color
+		}
+		else if (i==9) {
+			print LightGreen $9 Reset " "
+			#parse last dot-field (port/type) with diff. color
+		}
+		else {
+			print LightWhite $i Reset " "
+		}
+	}
+	printf "\n"
+}
