@@ -131,26 +131,11 @@
 <br>
 
 
-<!-- 
-
-| Download Link στο el.gamelink.gr |
-| ---------------------------------- |
-| [NoTails.. Tails Μενού](https://el.gamelink.gr/static/downloads-extra/NoTails-Tails-Menu-el.zip) | 
-
--->
-
-
-<!-- [NoTails.. Tails Μενού στο el.GameLink.gr](https://el.gamelink.gr/static/downloads-extra/NoTails-Tails-Menu-el.zip) -->
-
 <button style="display:inline-block;padding:0.7em 1.2em;margin:0 0.1em 0.1em 0;  background-color: #5e71c2; border:0.16em solid rgba(31, 135, 219, 0.57); border-radius:3em; box-sizing: border-box; text-decoration:none; font-family:'Roboto', sans-serif; font-weight:300; color:#FFFFFF; text-shadow: 0 0.04em 0.04em rgba(0,0,0,0.35); text-align:center; transition: all 0.2"><a href="https://el.gamelink.gr/static/gamelink.gr-notails-el-download.php" style="color:#fff"> NoTails.. Tails Μενού στο el.GameLink.gr </a> </button>
 
 
 <br>
 
-<!--
-> [!NOTE] 
-> 
- -->
 
 <blockquote style="background-color: #9e9e9e12">
 <b style="color: cornflowerblue;"> INFO </b> 
@@ -163,13 +148,6 @@ SHA256: 5894fe8cd3576de33957e643cc551ec2a7fc709a4906e90c797300f012fc6f4a
 
  <br>
 
-<!-- 
-
-| Download URL στο GITHUB |
-| -------------------------- |
-| [NoTails.. Tails Μενού ](https://github.com/RebelStreamers/NoTails..Tails-Menu-el) | 
-
- -->
 
 <button style="display:inline-block;padding:0.7em 1.2em;margin:0 0.1em 0.1em 0;  background-color: #5e71c2; border:0.16em solid rgba(31, 135, 219, 0.57); border-radius:3em; box-sizing: border-box; text-decoration:none; font-family:'Roboto', sans-serif; font-weight:300; color:#FFFFFF; text-shadow: 0 0.04em 0.04em rgba(0,0,0,0.35); text-align:center; transition: all 0.2"><a href="https://github.com/RebelStreamers/NoTails..Tails-Menu-el/releases/latest" style="color:#fff"> NoTails.. Tails Μενού στο GITHUB </a> </button>
 
